@@ -1,0 +1,27 @@
+
+h1 {
+  color: black;
+  height: 30px;
+  text-align: center;
+}
+
+p {
+  height: 15px;
+  text-align: center;
+}
+
+
+
+
+
+table {
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+table, th, td {
+  border: 1px solid #000;
+  padding: 6px 10px;
+}
+th {
+  background: #eee;
+}
